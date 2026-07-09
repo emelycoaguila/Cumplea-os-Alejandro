@@ -1,0 +1,251 @@
+/* ==========================
+   FUENTES
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Fredoka',sans-serif;
+}
+/* ==========================
+   PAGINA LOGIN
+========================== */
+.inicio{
+    background:linear-gradient(#87CEEB,#BFEFFF);
+    min-height:100vh;
+    overflow:hidden;
+    position:relative;
+}
+/* Pasto */
+.pasto{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:180px;
+    background:
+    repeating-linear-gradient(
+    90deg,
+    #4CAF50 0px,
+    #4CAF50 50px,
+    #43A047 50px,
+    #43A047 100px);
+    border-top:8px solid #2E7D32;
+}
+/* Nubes */
+.nube{
+    position:absolute;
+    width:170px;
+    height:60px;
+    background:white;
+    border-radius:50px;
+}
+.nube::before{
+    content:"";
+    position:absolute;
+    width:70px;
+    height:70px;
+    background:white;
+    border-radius:50%;
+    left:20px;
+    top:-25px;
+}
+.nube::after{
+    content:"";
+    position:absolute;
+    width:90px;
+    height:90px;
+    background:white;
+    border-radius:50%;
+    right:18px;
+    top:-35px;
+}
+.nube1{
+    left:-200px;
+    top:80px;
+    animation:nubes 30s linear infinite;
+}
+.nube2{
+    left:-300px;
+    top:180px;
+    animation:nubes 40s linear infinite;
+}
+.nube3{
+    left:-150px;
+    top:300px;
+    animation:nubes 25s linear infinite;
+}
+@keyframes nubes{
+from{
+left:-250px;
+}
+to{
+left:120%;
+}
+}
+/* LOGIN */
+.login{
+    width:420px;
+    background:white;
+    margin:60px auto;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    position:relative;
+    z-index:5;
+}
+.steve{
+    width:130px;
+    margin-bottom:20px;
+}
+.login h1{
+    font-family:'Press Start 2P',cursive;
+    color:#2E7D32;
+    font-size:22px;
+    line-height:45px;
+}
+.login p{
+    margin:25px 0;
+    font-size:20px;
+    color:#444;
+}
+.login input{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    font-size:18px;
+    background:#F1F1F1;
+    margin-bottom:25px;
+}
+.login button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:#4CAF50;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:bold;
+}
+.login button:hover{
+    transform:scale(1.05);
+    background:#2E7D32;
+}
+/* ==========================
+   PAGINA CUMPLE
+========================== */
+.cumple{
+    background:linear-gradient(#7EC8FF,#D8F8FF);
+}
+/* Encabezado */
+header{
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+    padding:40px;
+    border-bottom:8px solid #2E7D32;
+}
+header h1{
+    font-family:'Press Start 2P';
+    line-height:60px;
+    font-size:28px;
+}
+#saludo{
+    margin-top:20px;
+    font-size:26px;
+}
+/* Tarjetas */
+.mensaje,
+.galeria,
+.final{
+    width:90%;
+    max-width:1000px;
+    margin:45px auto;
+    background:white;
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 12px 25px rgba(0,0,0,.2);
+}
+.mensaje h2,
+.galeria h2,
+.final h2{
+    color:#2E7D32;
+    margin-bottom:25px;
+    text-align:center;
+}
+.mensaje p{
+    font-size:22px;
+    margin-bottom:20px;
+    line-height:38px;
+}
+.mensaje h3{
+    color:#FF9800;
+    text-align:center;
+    margin-top:30px;
+    font-size:28px;
+}
+/* Fotos */
+.fotos{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+.fotos img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:20px;
+    border:8px solid #8BC34A;
+    transition:.4s;
+}
+.fotos img:hover{
+    transform:scale(1.05);
+    border-color:#FFD54F;
+}
+/* Final */
+.final{
+    text-align:center;
+}
+.final p{
+    font-size:22px;
+    margin:20px;
+}
+.final button{
+    margin-top:20px;
+    padding:18px 35px;
+    border:none;
+    border-radius:15px;
+    background:#4CAF50;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+.final button:hover{
+    background:#2E7D32;
+    transform:scale(1.05);
+}
+/* Responsive */
+@media(max-width:768px){
+.login{
+width:90%;
+}
+header h1{
+font-size:18px;
+line-height:40px;
+}
+.fotos{
+grid-template-columns:1fr;
+}
+.fotos img{
+height:250px;
+}
+.mensaje p{
+font-size:18px;
+}
+}
